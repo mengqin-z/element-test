@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>神明会在哪一刻看见你｜七元素神之眼 · 同人向测试</title>
+<meta name="description" content="三十五个场景，二十一种神之眼。非官方同人娱乐测试。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;900&family=Noto+Sans+SC:wght@300;400;500&display=swap">
+<style>
+/* ===== tokens ===== */
+:root{
+  --bg:#0C1114;
+  --bg-2:#11181C;
+  --paper:#F2EBDD;
+  --paper-2:#E7DFCE;
+  --ink:#15191C;
+  --ink-soft:#4B5155;
+  --line:#2A3237;
+  --line-soft:#1B2226;
+  --dim:#7E878C;
+  --gold:#B08A46;
+  --gold-soft:#D8BB7E;
+  --serif:"Noto Serif SC","Songti SC","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular","DejaVu Sans Mono",monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:
+    radial-gradient(120% 80% at 50% -10%, #16202A 0%, rgba(12,17,20,0) 62%),
+    var(--bg);
+  color:var(--paper);
+  font-family:var(--sans);
+  font-weight:300;
+  line-height:1.75;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background-image:radial-gradient(rgba(242,235,221,.055) 1px, transparent 1px);
+  background-size:3px 3px;
+  opacity:.5;
+  z-index:0;
+}
+
+/* ===== shell ===== */
+.shell{
+  position:relative;
+  z-index:1;
+  width:100%;
+  max-width:760px;
+  margin:0 auto;
+  padding:26px 22px 40px;
+  flex:1 0 auto;
+  display:flex;
+  flex-direction:column;
+  gap:26px;
+}
+.topbar{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:14px;
+  padding-bottom:12px;
+  border-bottom:1px solid var(--line-soft);
+}
+.brand{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:13px;
+  letter-spacing:.16em;
+  color:var(--paper);
+  opacity:.82;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.brand-mark{color:var(--gold)}
+.tagnote{
+  font-family:var(--mono);
+  font-size:10.5px;
+  letter-spacing:.06em;
+  color:var(--dim);
+  white-space:nowrap;
+}
+
+main{display:block}
+.view{display:none}
+.view.is-active{display:block;animation:fadeUp .34s ease both}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:none}
+}
+
+/* ===== start ===== */
+.cover{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:22px;
+  padding:14px 0 6px;
+}
+.gem-wrap{
+  width:150px;
+  height:150px;
+  display:grid;
+  place-items:center;
+  filter:drop-shadow(0 0 18px rgba(176,138,70,.18));
+}
+.eyebrow{
+  font-family:var(--mono);
+  font-size:10.5px;
+  letter-spacing:.24em;
+  color:var(--gold);
+  text-transform:uppercase;
+}
+h1{
+  font-family:var(--serif);
+  font-weight:900;
+  font-size:clamp(30px,8.2vw,46px);
+  line-height:1.28;
+  letter-spacing:.01em;
+  max-width:11em;
+}
+.lede{
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(14px,3.7vw,16px);
+  line-height:2.05;
+  color:#C9C2B4;
+  max-width:25em;
+}
+.lede em{font-style:normal;color:var(--paper)}
+.meta-strip{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px 0;
+  width:100%;
+  border-top:1px solid var(--line-soft);
+  border-bottom:1px solid var(--line-soft);
+  padding:12px 0;
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:.08em;
+  color:var(--dim);
+}
+.meta-strip span{padding:0 14px}
+.meta-strip span+span{border-left:1px solid var(--line)}
+.meta-strip b{color:var(--paper);font-weight:400}
+
+.btn{
+  font-family:var(--sans);
+  font-size:15px;
+  letter-spacing:.1em;
+  border:1px solid var(--gold);
+  background:transparent;
+  color:var(--gold-soft);
+  padding:14px 42px;
+  min-height:48px;
+  cursor:pointer;
+  border-radius:2px;
+  transition:background .22s ease,color .22s ease,transform .12s ease;
+}
+.btn:hover{background:var(--gold);color:#131111}
+.btn:active{transform:translateY(1px)}
+.btn-ghost{
+  border-color:var(--line);
+  color:var(--dim);
+  padding:12px 24px;
+  font-size:13.5px;
+  letter-spacing:.06em;
+}
+.btn-ghost:hover{background:transparent;border-color:var(--paper);color:var(--paper)}
+.btn:focus-visible,.opt:focus-visible,.linkish:focus-visible{
+  outline:2px solid var(--gold-soft);
+  outline-offset:3px;
+}
+
+/* ===== quiz ===== */
+.quiz-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:.1em;
+  color:var(--dim);
+}
+.counter b{color:var(--paper);font-weight:400;font-size:13px}
+.scene-tag{
+  border:1px solid var(--line);
+  padding:3px 9px;
+  letter-spacing:.16em;
+  color:var(--gold-soft);
+  border-radius:1px;
+  font-size:10.5px;
+}
+.track{
+  height:2px;
+  width:100%;
+  background:var(--line-soft);
+  margin-top:10px;
+  overflow:hidden;
+}
+.track i{
+  display:block;
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,rgba(176,138,70,.4),var(--gold));
+  transition:width .34s cubic-bezier(.3,.7,.2,1);
+}
+.q-card{
+  margin-top:26px;
+  background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%);
+  color:var(--ink);
+  padding:30px 24px 12px;
+  border-radius:3px;
+  box-shadow:0 18px 40px -24px rgba(0,0,0,.9), inset 0 0 0 1px rgba(255,255,255,.5);
+  position:relative;
+}
+.q-card::after{
+  content:"";
+  position:absolute;
+  left:24px;right:24px;top:0;
+  height:2px;
+  background:linear-gradient(90deg,var(--gold),rgba(176,138,70,0));
+  opacity:.5;
+}
+.q-place{
+  font-family:var(--mono);
+  font-size:10.5px;
+  letter-spacing:.18em;
+  color:#8A7B5C;
+  text-transform:uppercase;
+}
+.q-text{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(20px,5.2vw,25px);
+  line-height:1.62;
+  margin:8px 0 20px;
+  letter-spacing:.005em;
+  text-wrap:pretty;
+}
+.opts{display:flex;flex-direction:column;border-top:1px solid rgba(21,25,28,.14)}
+.opt{
+  display:flex;
+  align-items:flex-start;
+  gap:13px;
+  width:100%;
+  text-align:left;
+  background:transparent;
+  border:none;
+  border-bottom:1px solid rgba(21,25,28,.14);
+  padding:16px 6px;
+  min-height:52px;
+  cursor:pointer;
+  font-family:var(--sans);
+  font-size:15.5px;
+  font-weight:400;
+  line-height:1.65;
+  color:#2B3134;
+  transition:background .18s ease,padding-left .18s ease;
+  position:relative;
+}
+.opt:hover{background:rgba(176,138,70,.10)}
+.opt .letter{
+  font-family:var(--mono);
+  font-size:12px;
+  letter-spacing:.05em;
+  color:#9A8F7A;
+  padding-top:4px;
+  min-width:14px;
+  transition:color .18s ease;
+}
+.opt:hover .letter{color:var(--gold)}
+.opt.picked{background:rgba(176,138,70,.20)}
+.opt.picked .letter{color:#7A5E22}
+.quiz-foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:18px;
+}
+
+/* ===== result ===== */
+.result-hero{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:12px;
+  padding-top:6px;
+}
+.result-hero .gem-wrap{width:124px;height:124px}
+.result-hero .eyebrow{color:var(--gold-soft)}
+.r-title{
+  font-family:var(--serif);
+  font-weight:900;
+  font-size:clamp(28px,8vw,40px);
+  letter-spacing:.02em;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.r-el{color:var(--el-color,#F2EBDD)}
+.r-dot{
+  width:9px;height:9px;
+  background:var(--el-color,#F2EBDD);
+  transform:rotate(45deg);
+  box-shadow:0 0 10px var(--el-color,#F2EBDD);
+  flex:0 0 auto;
+}
+.r-lead{
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(15px,4vw,17px);
+  line-height:1.95;
+  color:#CFC7B8;
+  max-width:24em;
+}
+.r-lead::before{content:"「"}
+.r-lead::after{content:"」"}
+
+.panel{
+  border:1px solid var(--line-soft);
+  background:rgba(242,235,221,.026);
+  padding:22px 20px;
+  border-radius:3px;
+}
+.panel + .panel{margin-top:14px}
+.panel-label{
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:.22em;
+  color:var(--gold);
+  margin-bottom:10px;
+}
+.panel-body{
+  font-size:15px;
+  line-height:1.95;
+  color:#DCD5C7;
+}
+.panel-body .dim{color:var(--dim)}
+.ally{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.chip{
+  border:1px solid var(--line);
+  padding:5px 12px;
+  font-size:12.5px;
+  letter-spacing:.08em;
+  color:#CFC7B8;
+  border-radius:1px;
+}
+.pick-row{
+  display:grid;
+  grid-template-columns:24px 88px 1fr;
+  gap:9px;
+  align-items:baseline;
+  padding:8px 0;
+  border-bottom:1px solid var(--line-soft);
+  font-size:13.5px;
+  line-height:1.6;
+}
+.pick-no{font-family:var(--mono);font-size:10.5px;color:#5F686D}
+.pick-place{font-size:12px;color:#8D9498}
+.pick-text{color:#D6CFC0}
+
+/* ratio */
+.ratio{display:flex;flex-direction:column;gap:11px;margin-top:4px}
+.row{display:grid;grid-template-columns:52px 1fr 46px;align-items:center;gap:10px}
+.row .en{font-size:13px;letter-spacing:.04em;color:#C6BEB0;display:flex;align-items:center;gap:6px}
+.row .en i{width:7px;height:7px;transform:rotate(45deg);display:inline-block;flex:0 0 auto}
+.row .bar{height:6px;background:var(--line-soft);position:relative;overflow:hidden;border-radius:1px}
+.row .bar s{display:block;height:100%;width:0;text-decoration:none;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.row .pc{font-family:var(--mono);font-size:11px;color:var(--dim);text-align:right}
+.row.top .en{color:#F2EBDD}
+.row.top .pc{color:var(--gold-soft)}
+
+/* dims */
+.dims{display:flex;flex-direction:column;gap:18px;margin-top:6px}
+.dim{display:flex;flex-direction:column;gap:6px}
+.dim-head{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.04em;color:var(--dim)}
+.dim-head b{font-weight:400;color:#EDE6D7}
+.dim-track{height:6px;background:var(--line-soft);position:relative;border-radius:1px}
+.dim-track::before{
+  content:"";position:absolute;left:50%;top:-4px;width:1px;height:14px;background:var(--line);
+}
+.dim-fill{
+  position:absolute;top:0;height:100%;width:0;border-radius:1px;
+  transition:width .8s cubic-bezier(.2,.8,.2,1),left .8s cubic-bezier(.2,.8,.2,1);
+}
+.dim-note{font-family:var(--mono);font-size:10.5px;color:#5F686D;letter-spacing:.04em}
+
+.result-actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center;
+  margin-top:6px;
+}
+.copy-hint{
+  text-align:center;
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:.08em;
+  color:var(--dim);
+  min-height:18px;
+}
+
+footer{
+  position:relative;
+  z-index:1;
+  flex:0 0 auto;
+  max-width:760px;
+  margin:0 auto;
+  width:100%;
+  padding:0 22px 26px;
+}
+.footer-inner{
+  border-top:1px solid var(--line-soft);
+  padding-top:14px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 16px;
+  justify-content:space-between;
+  font-family:var(--mono);
+  font-size:10.5px;
+  letter-spacing:.06em;
+  color:#5A6368;
+  line-height:1.9;
+}
+
+/* ===== responsive ===== */
+@media (max-width:768px){
+  .shell{padding:18px 16px 32px;gap:20px}
+  footer{padding:0 16px 22px}
+  .q-card{padding:24px 17px 6px}
+  .q-card::after{left:17px;right:17px}
+  .opt{font-size:15px;padding:15px 2px;gap:10px}
+  .meta-strip span{padding:0 10px}
+  .row{grid-template-columns:44px 1fr 40px;gap:8px}
+  .panel{padding:18px 16px}
+  .result-actions .btn{flex:1 1 auto;padding:13px 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">◆</span> 神之眼 · 同人向测试</div>
+    <div class="tagnote">非官方 · 娱乐用</div>
+  </header>
+
+  <main>
+    <!-- ===== 视图：封面 ===== -->
+    <section class="view is-active" id="view-start" data-route="start">
+      <div class="cover">
+        <div class="gem-wrap" id="cover-gem"></div>
+        <div class="eyebrow">七元素 · 二十一结局</div>
+        <h1>神明会在<br>哪一刻看见你</h1>
+        <p class="lede">人总在某个瞬间，忽然想要成为什么。<br>那一刻，神明会低头看一眼。<br><em>你会在哪一刻，被看见。</em></p>
+        <div class="meta-strip">
+          <span><b>35</b> 道场景</span>
+          <span><b>21</b> 类神之眼</span>
+          <span>约 <b>6</b> 分钟</span>
+        </div>
+        <button class="btn" id="btn-start" type="button">开始作答</button>
+      </div>
+    </section>
+
+    <!-- ===== 视图：答题 ===== -->
+    <section class="view" id="view-quiz" data-route="quiz">
+      <div class="quiz-head">
+        <div class="counter"><b id="q-index">01</b> / 35</div>
+        <div class="scene-tag" id="q-scene">书页</div>
+      </div>
+      <div class="track"><i id="q-progress"></i></div>
+
+      <div class="q-card">
+        <div class="q-place" id="q-place">蒙德桥</div>
+        <p class="q-text" id="q-text"></p>
+        <div class="opts" id="q-opts"></div>
+      </div>
+
+      <div class="quiz-foot">
+        <button class="btn btn-ghost" id="btn-back" type="button">上一题</button>
+        <button class="btn btn-ghost" id="btn-restart" type="button">重新开始</button>
+      </div>
+    </section>
+
+    <!-- ===== 视图：结果 ===== -->
+    <section class="view" id="view-result" data-route="result">
+      <div class="result-hero">
+        <div class="gem-wrap" id="result-gem"></div>
+        <div class="eyebrow" id="result-eyebrow">雷系神之眼</div>
+        <h2 class="r-title" id="result-title"><span class="r-dot"></span><span class="r-el" id="result-el">雷</span> · <span id="result-name">夜谈者</span></h2>
+        <p class="r-lead" id="result-lead"></p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-label">授予的瞬间</div>
+        <div class="panel-body" id="result-grant"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-label">你的样子</div>
+        <div class="panel-body" id="result-persona"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-label">适合一起组队</div>
+        <div class="ally" id="result-ally"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-label">七元素共鸣分布</div>
+        <div class="ratio" id="result-ratio"></div>
+        <div class="panel-body dim" id="result-ratio-note" style="margin-top:12px;font-size:12.5px"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-label">性格倾向</div>
+        <div class="dims" id="result-dims"></div>
+      </div>
+
+      <div class="panel" id="items-panel" style="display:none">
+        <div class="panel-label">我的 35 个选择</div>
+        <div class="panel-body" id="items-list"></div>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn" id="btn-copy" type="button">复制结果</button>
+        <button class="btn btn-ghost" id="btn-again" type="button">再测一次</button>
+      </div>
+      <div class="copy-hint" id="copy-hint"></div>
+      <div class="result-actions" style="margin-top:14px">
+        <button class="btn btn-ghost" id="btn-show-items" type="button">查看我的 35 个选择</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <span>非官方同人娱乐测试 · 不使用官方图片、标识与角色立绘</span>
+    <span>文案自写 · 与任何官方设定无关</span>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   数据层
+   ===================================================================== */
+
+var ELEMENTS = {
+  "雷": { color: "#8B7BD8", latin: "Electro" },
+  "草": { color: "#7BA05B", latin: "Dendro"  },
+  "火": { color: "#D06A46", latin: "Pyro"    },
+  "水": { color: "#4E8FAE", latin: "Hydro"   },
+  "风": { color: "#5BA08C", latin: "Anemo"   },
+  "岩": { color: "#B08A45", latin: "Geo"     },
+  "冰": { color: "#6BA8B6", latin: "Cryo"    }
+};
+
+var SELF = {
+  "雷": "你经历过迷茫，但没有停在原地。你学会了换一个角度把自己看清楚，也学会了接受看不清楚的部分。",
+  "草": "你相信智慧是手段，日子才是目的。你不急着给别人答案，更愿意把问题拆开，让它自己长出来。",
+  "火": "你相信小火种能传下去。你接得住别人没走完的那一段，也愿意把它交到下一双手里。",
+  "水": "你的愿望不带条件。你愿意陪着，不索取，也不太解释。",
+  "风": "你知道时间会改变很多事。你允许自己停下来，也允许自己随时再走。",
+  "岩": "你身后不再空无一人。你已经找到想守住的东西，并且愿意为它站在同一个位置上。",
+  "冰": "你一直面对「自我」和「该成为的样子」之间的裂缝，但你没有拆掉任何一边。你用自己的方式，让它们共存。"
+};
+
+/* 21 类结果：元素 + 获取场景 */
+var RESULTS = {
+  "雷|书页": { name:"顿悟者", lead:"答案不是别人给的，是你写出来的。",
+    grant:"你把旧日记翻到最后一页，忽然认出写的人是自己。那一刻你没有惊讶，只是把笔放下了。",
+    persona:"你习惯先和自己辩论，再和世界辩论。想不通的时候你写字，不太找人。",
+    ally:["草","风"] },
+  "雷|行旅": { name:"破雾者", lead:"走进雾里，走了一半才想通。",
+    grant:"雾散之前你先动了脚。走到中途，你才发现自己一直站在哪一边。",
+    persona:"你不肯站在原地想，也不肯让走错的路白走。岔口你会记下来。",
+    ally:["岩","水"] },
+  "雷|人间": { name:"夜谈者", lead:"有人替你说出了你早就知道的话。",
+    grant:"有人陪你聊到深夜，说了一句你早就知道的话。你点头，然后把杯子放下了。",
+    persona:"你的顿悟常来自别人。你陪人熬的那些夜，最后照亮的是自己。",
+    ally:["草","火"] },
+  "草|书页": { name:"求解者", lead:"你把每一页都读成了自己的问题。",
+    grant:"一页书你翻了三遍，把每一条都读成了自己的问题。合上书的时候，你已经有答案了，只是还没说。",
+    persona:"你信日子能被读明白，也信问题可以拆开。你不太急着下结论。",
+    ally:["火","水"] },
+  "草|行旅": { name:"巡林者", lead:"书里写的东西，你要亲手摸过才算。",
+    grant:"你走进林子，用手摸了一遍书里写的东西。回来的路上你没说话，但笔记改了七处。",
+    persona:"比起结论，你更信现场。见过一次，你才敢说知道。",
+    ally:["风","岩"] },
+  "草|人间": { name:"育苗者", lead:"你守着一个人，等到第三年才看见变化。",
+    grant:"你守着一个人慢慢长大，等到第三年才看见变化。你没有邀功，只是把水又浇了一遍。",
+    persona:"你不催，也不抢。你知道有些事只能等。",
+    ally:["火","冰"] },
+  "火|书页": { name:"传火者", lead:"你接的不是火，是别人没走完的那一段。",
+    grant:"你在旧记录里读到一件没做完的事，把它当成了自己的事。你没有问为什么是你。",
+    persona:"你对「接手」这件事没有犹豫。答应下来的，你会走完。",
+    ally:["岩","草"] },
+  "火|行旅": { name:"举灯者", lead:"路太黑，你先把灯举起来。",
+    grant:"路太黑，你先把灯举起来，没问后面有没有人跟。走了很久，你才发现身后有一串脚步声。",
+    persona:"你不解释为什么，先照亮这一段再说。",
+    ally:["风","水"] },
+  "火|人间": { name:"添薪者", lead:"你不抢火，你让火久一点。",
+    grant:"你看别人的火要灭了，往里添了一根柴。添完你退回去，坐回原来的位置。",
+    persona:"你表达在意的方式很轻：不多说，只让它别灭。",
+    ally:["草","岩"] },
+  "水|书页": { name:"理想者", lead:"你的原则是从故事里长出来的。",
+    grant:"你在一本旧戏文里读到一句话，然后照着它活了很多年。那句话没人要求你守，是你自己要守。",
+    persona:"你的坚持不吵，也不解释。它就是你日常里那些不变的小事。",
+    ally:["岩","雷"] },
+  "水|行旅": { name:"摆渡者", lead:"你总在送人，送完不留名字。",
+    grant:"你把人送到对岸，自己回来。船靠岸的时候，你已经在解缆了。",
+    persona:"你不觉得这算牺牲，你只是顺手。",
+    ally:["风","岩"] },
+  "水|人间": { name:"承泪者", lead:"你没递纸巾，只是没走。",
+    grant:"有人在你面前哭，你没递纸巾，只是没走。等他不哭了，你才起身去倒水。",
+    persona:"你接得住别人的难过，自己那份放在最后。",
+    ally:["火","冰"] },
+  "风|书页": { name:"停风者", lead:"你不追。你只是不再追。",
+    grant:"你在别人的游记里读到「停下来」，然后真的停了。停下的第一件事，是把行李放下。",
+    persona:"你把「停」当成一件正经事做，不当作放弃。",
+    ally:["岩","草"] },
+  "风|行旅": { name:"远行者", lead:"你的答案永远在下一段路上。",
+    grant:"你在路上换了第三个地方，才把一件旧事放下。放下的时候你没有仪式，只是不再提。",
+    persona:"你走不是逃，是去看看。回来时你讲的是路上的事，不是那件旧事。",
+    ally:["水","雷"] },
+  "风|人间": { name:"借风者", lead:"你习惯把风让出去。",
+    grant:"你把顺风让给要赶路的人。他回头谢你，你摆摆手，说路还长。",
+    persona:"别人飞起来，你也高兴。你不觉得这亏。",
+    ally:["草","火"] },
+  "岩|书页": { name:"守石者", lead:"答应过的事，你写在纸上。",
+    grant:"你在契约的末尾看见自己的名字，隔了十年还认账。对方早就忘了，你还记得日期。",
+    persona:"你信文字比信记性可靠。你不太说漂亮话，说了就算数。",
+    ally:["冰","风"] },
+  "岩|行旅": { name:"负石者", lead:"重量往自己肩上放。",
+    grant:"你把最重的那箱东西接过来，一直扛到山下。到了地方，你只说了一句「不重」。",
+    persona:"你不多话。别人回头的时候，你还在。",
+    ally:["火","水"] },
+  "岩|人间": { name:"铺路者", lead:"你做的事，大多给后面的人用。",
+    grant:"你在队伍最后，把松动的石头一块块垫平。等所有人过去了，你才跟上。",
+    persona:"你不在意自己走第几个。",
+    ally:["风","草"] },
+  "冰|书页": { name:"开路者", lead:"别人给的路，不合脚就折起来。",
+    grant:"你在地图的边缘发现一条没画上去的路。你走过别人给的路，然后自己画一条。",
+    persona:"你不擅长解释为什么不合脚。你只是把地图改了，然后继续走。",
+    ally:["水","火"] },
+  "冰|行旅": { name:"独雪者", lead:"雪地上只有一行脚印，是你的。",
+    grant:"雪地上只有一行脚印，是你的。走到一半你回头看了一次，然后继续往前。",
+    persona:"你走得慢，但方向清楚。你不解释为什么一个人走。",
+    ally:["岩","雷"] },
+  "冰|人间": { name:"留白者", lead:"你在关系里留余地。",
+    grant:"有人要靠近，你退了半步，把位置留出来。那半步不是拒绝，是让彼此都还有地方站。",
+    persona:"你知道有些距离是保护，不是冷淡。",
+    ally:["水","风"] }
+};
+
+/* 35 道题：scene 为获取场景，是结果差分的依据 */
+var QUESTIONS = [
+  { scene:"人间", place:"蒙德桥", text:"提米蹲在桥头喂鸽子，面包屑撒了一地。", opts:[
+    { t:"悄悄绕开，不惊动鸽子", m:"草", s:"水" },
+    { t:"帮他把面包屑撒开", m:"水", s:"草" },
+    { t:"靠在桥栏上吹风，想起以前的事", m:"风", s:"冰" },
+    { t:"提议把鸽子训成送信队", m:"雷", s:"火" } ] },
+  { scene:"人间", place:"风起地", text:"大树下有人问你：想成为什么样的人。", opts:[
+    { t:"先看清自己，再决定方向", m:"雷", s:"风" },
+    { t:"把平凡的日子过明白", m:"草", s:"水" },
+    { t:"接过前人的手稿，继续往下传", m:"火", s:"岩" },
+    { t:"找到值得守护的人", m:"岩", s:"冰" } ] },
+  { scene:"人间", place:"璃月港码头", text:"商人出高价收你手里的稀有材料，朋友那边正急着用。", opts:[
+    { t:"先给朋友，钱以后再说", m:"岩", s:"水" },
+    { t:"谈一个两边都不亏的价", m:"草", s:"雷" },
+    { t:"直接回绝，按自己的原则来", m:"冰", s:"火" },
+    { t:"帮商人另找替代，绕开这场冲突", m:"风", s:"草" } ] },
+  { scene:"书页", place:"鸣神大社", text:"抽到的签写着：你走的路和众人期待不同。", opts:[
+    { t:"接受矛盾，用自己的方式与它共存", m:"冰", s:"雷" },
+    { t:"停下来听风，不急着证明", m:"风", s:"水" },
+    { t:"把签折好，继续走", m:"火", s:"岩" },
+    { t:"重解一遍签文，找出别的解释", m:"草", s:"冰" } ] },
+  { scene:"书页", place:"须弥书摊", text:"两个人吵起来：智慧到底是不是目的。", opts:[
+    { t:"智慧是手段，生活才是目的", m:"草", s:"雷" },
+    { t:"没有智慧，怎么守住重要的人", m:"岩", s:"火" },
+    { t:"先问他们各自真正想要什么", m:"雷", s:"草" },
+    { t:"把这场争论写成故事，留给后人判断", m:"水", s:"风" } ] },
+  { scene:"人间", place:"枫丹歌剧院", text:"开场前一刻，主演来不了。", opts:[
+    { t:"上台救场，先演了再说", m:"火", s:"水" },
+    { t:"去后台安抚快哭出来的替补", m:"水", s:"岩" },
+    { t:"提议改剧本，用另一种方式演", m:"雷", s:"冰" },
+    { t:"到门口吹风，等开场再进去", m:"风", s:"草" } ] },
+  { scene:"行旅", place:"龙脊雪山", text:"暴风雪里，同行的人走不动了。", opts:[
+    { t:"背起他，先离开危险区", m:"岩", s:"火" },
+    { t:"找背风处生火，慢慢恢复", m:"火", s:"草" },
+    { t:"判断路线，果断下撤", m:"冰", s:"雷" },
+    { t:"鼓励他慢慢走，不把人丢下", m:"水", s:"风" } ] },
+  { scene:"书页", place:"层岩巨渊", text:"矿道尽头有一本前人留下的笔记。", opts:[
+    { t:"带出去，交给后面的人", m:"火", s:"岩" },
+    { t:"坐下来读完，再决定怎么走", m:"草", s:"冰" },
+    { t:"按笔记去找那条隐藏路线", m:"雷", s:"风" },
+    { t:"留在原处，给下一个迷路的人", m:"水", s:"岩" } ] },
+  { scene:"人间", place:"海灯节", text:"霄灯要放了，你在灯上写一个愿望。", opts:[
+    { t:"愿重要的人平安", m:"岩", s:"火" },
+    { t:"愿自己不再迷茫", m:"雷", s:"风" },
+    { t:"愿热爱不被磨灭", m:"火", s:"水" },
+    { t:"愿能平静地接受失去", m:"冰", s:"草" } ] },
+  { scene:"行旅", place:"至冬雪原", text:"有人问你：如果过去一直跟着你，怎么办。", opts:[
+    { t:"停下来歇一歇，歇够了再走", m:"风", s:"水" },
+    { t:"与矛盾共存，走出自己的路", m:"冰", s:"雷" },
+    { t:"把过去烧成火种，传下去", m:"火", s:"草" },
+    { t:"守住此刻身后的人", m:"岩", s:"冰" } ] },
+  { scene:"人间", place:"望舒客栈", text:"客栈里那位客人住了三年，等一封迟到的信。", opts:[
+    { t:"烧一壶水，陪他坐到天亮", m:"火", s:"水" },
+    { t:"替他去打听那人的下落", m:"雷", s:"风" },
+    { t:"劝他把房退了，别等了", m:"冰", s:"火" },
+    { t:"替他留着那间房，房钱记在账上", m:"岩", s:"水" } ] },
+  { scene:"人间", place:"稻妻雨里", text:"雨里有人撑着伞，等一封回信。", opts:[
+    { t:"撑伞陪她一起等", m:"水", s:"雷" },
+    { t:"替她写一封新的信", m:"风", s:"草" },
+    { t:"告诉她：回信不会来了", m:"冰", s:"岩" },
+    { t:"陪她把伞收起来，淋一场雨", m:"火", s:"水" } ] },
+  { scene:"行旅", place:"骑士团训练场", text:"新兵练了三个月，还是打不中靶。", opts:[
+    { t:"陪他练到天黑", m:"水", s:"火" },
+    { t:"教他改握弓的姿势", m:"草", s:"冰" },
+    { t:"让他先歇一天", m:"风", s:"水" },
+    { t:"换一个更近的靶", m:"雷", s:"风" } ] },
+  { scene:"书页", place:"教令院门口", text:"两个学者在争一篇论文的署名。", opts:[
+    { t:"站到先把研究做出来的那个人那边", m:"岩", s:"火" },
+    { t:"当场把两人的贡献一条条列出来", m:"雷", s:"风" },
+    { t:"不掺和，回去做自己的题", m:"冰", s:"岩" },
+    { t:"把这场争论原样记下，留给后来的人", m:"风", s:"雷" } ] },
+  { scene:"人间", place:"阿如村", text:"一个孩子拉住你的衣角：你要走吗。", opts:[
+    { t:"留下来教他们识字", m:"草", s:"冰" },
+    { t:"带他们去看一次外面的世界", m:"风", s:"火" },
+    { t:"留一箱书再走", m:"岩", s:"雷" },
+    { t:"答应他们明年回来", m:"水", s:"火" } ] },
+  { scene:"书页", place:"枫丹沉船", text:"沉船里有一封没寄出的信。", opts:[
+    { t:"想办法交给收信的人", m:"岩", s:"水" },
+    { t:"读完再决定要不要送", m:"草", s:"冰" },
+    { t:"原样放回，让它留在原处", m:"冰", s:"风" },
+    { t:"抄一份带走，原件留下", m:"雷", s:"火" } ] },
+  { scene:"行旅", place:"纳塔擂台", text:"你被推到擂台边上，所有人都在看。", opts:[
+    { t:"上场，打完再说", m:"火", s:"草" },
+    { t:"先问清规则再动手", m:"雷", s:"风" },
+    { t:"自己走下台，把位置让出来", m:"水", s:"岩" },
+    { t:"站到场边，只看不喊", m:"风", s:"冰" } ] },
+  { scene:"行旅", place:"至冬列车", text:"雪夜列车，邻座陌生人递来一杯热茶。", opts:[
+    { t:"接过来，道谢", m:"水", s:"雷" },
+    { t:"先问他冷不冷", m:"草", s:"水" },
+    { t:"婉拒，把窗关上", m:"冰", s:"岩" },
+    { t:"把自己的围巾递过去", m:"火", s:"风" } ] },
+  { scene:"行旅", place:"须弥雨林", text:"一只驮兽受了伤，倒在路边。", opts:[
+    { t:"背它回营地", m:"岩", s:"火" },
+    { t:"敷上草药，再包起来", m:"草", s:"冰" },
+    { t:"去找它的主人", m:"风", s:"雷" },
+    { t:"守在旁边，等它自己能走", m:"水", s:"岩" } ] },
+  { scene:"行旅", place:"深渊边缘", text:"撤离到最后一步，队友让你先走。", opts:[
+    { t:"先把队友推出去", m:"岩", s:"冰" },
+    { t:"一起数着脚步往外撤", m:"雷", s:"草" },
+    { t:"留下断后，让他们走", m:"火", s:"岩" },
+    { t:"留在最后，确认每个人都走了", m:"冰", s:"风" } ] },
+  { scene:"人间", place:"猫尾酒馆", text:"有人赊了三个月的账，老板开始记账。", opts:[
+    { t:"替他把账结了", m:"水", s:"火" },
+    { t:"问他遇上什么事", m:"草", s:"水" },
+    { t:"按规矩把账记上，不多不少", m:"岩", s:"雷" },
+    { t:"让他用干活抵账", m:"雷", s:"草" } ] },
+  { scene:"书页", place:"蒙德城门", text:"一起走了半年的旅伴要走了。", opts:[
+    { t:"送他到桥头就回来", m:"风", s:"水" },
+    { t:"收拾东西跟他走一段", m:"火", s:"风" },
+    { t:"留下来替他照看那间屋子", m:"岩", s:"草" },
+    { t:"写封信，等他到了再拆", m:"冰", s:"雷" } ] },
+  { scene:"人间", place:"往生堂门口", text:"一场葬礼，家属站在门口不知道往哪走。", opts:[
+    { t:"陪他们把这套流程走完", m:"水", s:"岩" },
+    { t:"把仪式的规矩再核对一遍", m:"岩", s:"冰" },
+    { t:"按年份把这件事记进册子", m:"冰", s:"草" },
+    { t:"帮忙抬棺，送到山上", m:"火", s:"风" } ] },
+  { scene:"人间", place:"稻妻町屋", text:"老人的铺子关了十年，招牌还挂着。", opts:[
+    { t:"帮他把铺子重新开起来", m:"火", s:"岩" },
+    { t:"问他为什么还留着", m:"草", s:"冰" },
+    { t:"替他写一块新招牌", m:"风", s:"草" },
+    { t:"什么也不说，每天来买一样东西", m:"冰", s:"水" } ] },
+  { scene:"行旅", place:"神社后山", text:"一只狐狸后腿受了伤，缩在石阶下。", opts:[
+    { t:"抱回去给它包扎", m:"水", s:"草" },
+    { t:"在原地等它自己走过来", m:"草", s:"风" },
+    { t:"去找神社的人来处理", m:"雷", s:"冰" },
+    { t:"把路让开，让它自己走", m:"风", s:"岩" } ] },
+  { scene:"书页", place:"沙漠遗迹", text:"洞窟深处有一幅看不懂的壁画。", opts:[
+    { t:"拓下来带回去研究", m:"草", s:"雷" },
+    { t:"就地比对纹样，猜它的年代", m:"冰", s:"草" },
+    { t:"照着画里的路线走一遍", m:"风", s:"火" },
+    { t:"叫更多人来一起看", m:"雷", s:"水" } ] },
+  { scene:"书页", place:"枫丹法庭外", text:"一个人被误判，明天开庭。", opts:[
+    { t:"替他找证据", m:"草", s:"冰" },
+    { t:"在门口陪他等到开庭", m:"水", s:"岩" },
+    { t:"把旧判例一条条翻出来", m:"岩", s:"雷" },
+    { t:"当庭把话说出来", m:"火", s:"风" } ] },
+  { scene:"行旅", place:"枫丹港口", text:"一艘船要开了，去没去过的地方。", opts:[
+    { t:"上船", m:"风", s:"水" },
+    { t:"留在岸上，把行李递上去", m:"岩", s:"草" },
+    { t:"先问船长这趟去哪里", m:"雷", s:"冰" },
+    { t:"等船看不见了再走", m:"水", s:"火" } ] },
+  { scene:"人间", place:"纳塔篝火", text:"老人开始讲祖辈的事，火快烧完了。", opts:[
+    { t:"听完，把故事记下来", m:"草", s:"水" },
+    { t:"追问细节，直到他讲不出", m:"雷", s:"草" },
+    { t:"站起来，把火拨得更旺", m:"火", s:"岩" },
+    { t:"把位置让给更小的孩子", m:"水", s:"风" } ] },
+  { scene:"行旅", place:"火山口", text:"有人坚持要下到火山口里去。", opts:[
+    { t:"先下去探一段", m:"火", s:"雷" },
+    { t:"拦住他，把风险讲清楚", m:"岩", s:"冰" },
+    { t:"算出最稳的下法", m:"草", s:"风" },
+    { t:"陪他一起下，绳子系两根", m:"冰", s:"火" } ] },
+  { scene:"书页", place:"至冬集市", text:"摊上摆着一块旧军牌，卖主说不知道是谁的。", opts:[
+    { t:"买下来，想办法找到家属", m:"水", s:"草" },
+    { t:"记下编号，回去查档案", m:"冰", s:"雷" },
+    { t:"跟卖主讨价还价", m:"雷", s:"火" },
+    { t:"把自己的东西也摆出来卖", m:"风", s:"岩" } ] },
+  { scene:"书页", place:"无名村", text:"村口有一块没有字的碑。", opts:[
+    { t:"替它刻上名字", m:"岩", s:"火" },
+    { t:"把每个人的说法分别记下", m:"冰", s:"草" },
+    { t:"问村里还有谁记得", m:"水", s:"雷" },
+    { t:"每年回来放一束花", m:"风", s:"水" } ] },
+  { scene:"书页", place:"空屋", text:"前任住客走得急，东西都还在。", opts:[
+    { t:"一样样收好，等他自己回来拿", m:"岩", s:"水" },
+    { t:"翻一遍，看看那人是什么样的人", m:"草", s:"风" },
+    { t:"把有用的带走，其余留下", m:"雷", s:"冰" },
+    { t:"全部留下，什么也不动", m:"冰", s:"草" } ] },
+  { scene:"行旅", place:"渡口", text:"船夫说，只收一个人的钱。", opts:[
+    { t:"让另外那个人先上船", m:"水", s:"岩" },
+    { t:"跟船夫讲价，两个人一起走", m:"雷", s:"草" },
+    { t:"自己游过去", m:"火", s:"风" },
+    { t:"站在岸边，看船走", m:"风", s:"冰" } ] },
+  { scene:"书页", place:"深夜书房", text:"一封信写到一半，天快亮了。", opts:[
+    { t:"继续写，写到天亮", m:"草", s:"水" },
+    { t:"撕掉，重写一封短的", m:"火", s:"雷" },
+    { t:"收起来，等想清楚再写", m:"冰", s:"风" },
+    { t:"不写了，直接去找那个人", m:"风", s:"岩" } ] }
+];
+
+/* =====================================================================
+   神之眼徽记（内联 SVG）
+   ===================================================================== */
+function gemSVG(color, lit){
+  var cx = 60, cy = 62, R = 44, r = 17, n = 7;
+  var pts = [], inner = [], i, a;
+  for (i = 0; i < n; i++){
+    a = (-90 + i * 360 / n) * Math.PI / 180;
+    pts.push([cx + R * Math.cos(a), cy + R * Math.sin(a)]);
+    inner.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]);
+  }
+  function poly(list){
+    return list.map(function(p){ return p[0].toFixed(1) + "," + p[1].toFixed(1); }).join(" ");
+  }
+  var faces = "";
+  for (i = 0; i < n; i++){
+    var j = (i + 1) % n;
+    var op = 0.10 + (i % 3) * 0.07;
+    var d = "M " + pts[i][0].toFixed(1) + " " + pts[i][1].toFixed(1) +
+            " L " + pts[j][0].toFixed(1) + " " + pts[j][1].toFixed(1) +
+            " L " + inner[j][0].toFixed(1) + " " + inner[j][1].toFixed(1) +
+            " L " + inner[i][0].toFixed(1) + " " + inner[i][1].toFixed(1) + " Z";
+    faces += '<path d="' + d + '" fill="' + (lit ? color : "#8C9499") + '" fill-opacity="' + (lit ? op : 0) + '"/>';
+  }
+  var core = lit
+    ? '<circle cx="' + cx + '" cy="' + cy + '" r="9" fill="' + color + '" fill-opacity=".92"/>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="3.2" fill="#FFF7E6" fill-opacity=".9"/>'
+    : '<circle cx="' + cx + '" cy="' + cy + '" r="9" fill="none" stroke="#8C9499" stroke-opacity=".5"/>';
+  return '<svg viewBox="0 0 120 124" width="100%" height="100%" role="img" aria-label="神之眼徽记">' +
+    '<polygon points="' + poly(pts) + '" fill="none" stroke="#B08A46" stroke-width="1.1" stroke-opacity="' + (lit ? ".95" : ".45") + '"/>' +
+    '<polygon points="' + poly(inner) + '" fill="none" stroke="#B08A46" stroke-width=".8" stroke-opacity="' + (lit ? ".8" : ".3") + '"/>' +
+    faces + core +
+    '</svg>';
+}
+
+/* =====================================================================
+   状态与路由
+   ===================================================================== */
+var state = { idx: 0, answers: new Array(QUESTIONS.length).fill(-1), result: null };
+
+var views = {
+  start: document.getElementById("view-start"),
+  quiz: document.getElementById("view-quiz"),
+  result: document.getElementById("view-result")
+};
+
+function go(route){
+  Object.keys(views).forEach(function(k){
+    views[k].classList.toggle("is-active", k === route);
+  });
+  var h = "#/" + route;
+  if (location.hash !== h){
+    try { history.replaceState(null, "", h); }
+    catch (e) { location.hash = h; }
+  }
+  window.scrollTo(0, 0);
+}
+
+/* =====================================================================
+   封面
+   ===================================================================== */
+document.getElementById("cover-gem").innerHTML = gemSVG("#8C9499", false);
+
+document.getElementById("btn-start").addEventListener("click", function(){
+  state.idx = 0;
+  state.answers = new Array(QUESTIONS.length).fill(-1);
+  state.result = null;
+  go("quiz");
+  renderQuestion();
+});
+
+/* =====================================================================
+   答题
+   ===================================================================== */
+var elIndex = document.getElementById("q-index");
+var elScene = document.getElementById("q-scene");
+var elPlace = document.getElementById("q-place");
+var elText  = document.getElementById("q-text");
+var elOpts  = document.getElementById("q-opts");
+var elProg  = document.getElementById("q-progress");
+
+function renderQuestion(){
+  var q = QUESTIONS[state.idx];
+  elIndex.textContent = String(state.idx + 1).padStart(2, "0");
+  elScene.textContent = q.scene;
+  elPlace.textContent = q.place;
+  elText.textContent = q.text;
+  elProg.style.width = ((state.idx + 1) / QUESTIONS.length * 100).toFixed(2) + "%";
+
+  elOpts.innerHTML = "";
+  var letters = ["A", "B", "C", "D"];
+  q.opts.forEach(function(o, i){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "opt" + (state.answers[state.idx] === i ? " picked" : "");
+    b.innerHTML = '<span class="letter">' + letters[i] + '</span><span>' + o.t + '</span>';
+    b.addEventListener("click", function(){ pick(i, b); });
+    elOpts.appendChild(b);
+  });
+}
+
+function pick(i, btn){
+  state.answers[state.idx] = i;
+  btn.classList.add("picked");
+  elOpts.querySelectorAll(".opt").forEach(function(b){ b.classList.remove("picked"); });
+  btn.classList.add("picked");
+  setTimeout(function(){
+    if (state.idx < QUESTIONS.length - 1){
+      state.idx += 1;
+      renderQuestion();
+    } else {
+      finish();
+    }
+  }, 210);
+}
+
+document.getElementById("btn-back").addEventListener("click", function(){
+  if (state.idx > 0){
+    state.idx -= 1;
+    renderQuestion();
+  } else {
+    go("start");
+  }
+});
+
+document.getElementById("btn-restart").addEventListener("click", function(){
+  state.idx = 0;
+  state.answers = new Array(QUESTIONS.length).fill(-1);
+  renderQuestion();
+});
+
+/* =====================================================================
+   计分
+   ===================================================================== */
+function compute(){
+  var score = {}, hit = {}, mainHit = {}, modeScore = {};
+  Object.keys(ELEMENTS).forEach(function(e){
+    score[e] = 0; hit[e] = 0; mainHit[e] = 0;
+    modeScore[e] = { "书页": 0, "行旅": 0, "人间": 0 };
+  });
+
+  var picks = [];
+  QUESTIONS.forEach(function(q, i){
+    var oi = state.answers[i];
+    if (oi < 0) return;
+    var o = q.opts[oi];
+    picks.push({ q: q, o: o });
+    score[o.m] += 2; hit[o.m] += 1; mainHit[o.m] += 1;
+    modeScore[o.m][q.scene] += 2;
+    score[o.s] += 1; hit[o.s] += 1;
+    modeScore[o.s][q.scene] += 1;
+  });
+
+  var order = Object.keys(ELEMENTS);
+  var ranked = order.slice().sort(function(a, b){
+    if (score[b] !== score[a]) return score[b] - score[a];
+    if (hit[b] !== hit[a]) return hit[b] - hit[a];
+    if (mainHit[b] !== mainHit[a]) return mainHit[b] - mainHit[a];
+    return Math.random() - .5;
+  });
+  var top = ranked[0];
+
+  var scenes = ["书页", "行旅", "人间"];
+  var modeBest = 0;
+  scenes.forEach(function(s){ if (modeScore[top][s] > modeBest) modeBest = modeScore[top][s]; });
+  var tied = scenes.filter(function(s){ return modeScore[top][s] === modeBest; });
+  var mode = tied[Math.floor(Math.random() * tied.length)];
+
+  return {
+    top: top, mode: mode, score: score, hit: hit,
+    modeScore: modeScore, picks: picks,
+    total: picks.length * 3
+  };
+}
+
+function finish(){
+  state.result = compute();
+  go("result");
+  renderResult();
+}
+
+/* =====================================================================
+   结果
+   ===================================================================== */
+function renderResult(){
+  var r = state.result;
+  var el = r.top;
+  var color = ELEMENTS[el].color;
+  var info = RESULTS[el + "|" + r.mode];
+
+  document.getElementById("view-result").style.setProperty("--el-color", color);
+  document.getElementById("result-gem").innerHTML = gemSVG(color, true);
+  document.getElementById("result-eyebrow").textContent =
+    ELEMENTS[el].latin + " · " + el + "系神之眼 · 在" + r.mode + "里得到";
+  document.getElementById("result-el").textContent = el + "系";
+  document.getElementById("result-name").textContent = info.name;
+  document.getElementById("result-lead").textContent = info.lead;
+  document.getElementById("result-grant").textContent = info.grant;
+  document.getElementById("result-persona").innerHTML =
+    info.persona + '<div class="dim" style="margin-top:10px">' + SELF[el] + '</div>';
+
+  var allyBox = document.getElementById("result-ally");
+  allyBox.innerHTML = "";
+  info.ally.forEach(function(a){
+    var s = document.createElement("span");
+    s.className = "chip";
+    s.style.borderColor = "rgba(255,255,255,.16)";
+    s.innerHTML = '<span style="color:' + ELEMENTS[a].color + '">◆</span> ' + a + " / " + a + "系";
+    allyBox.appendChild(s);
+  });
+
+  /* 七元素占比 */
+  var ratioBox = document.getElementById("result-ratio");
+  ratioBox.innerHTML = "";
+  var max = Math.max.apply(null, Object.keys(ELEMENTS).map(function(e){ return r.score[e]; }));
+  var sorted = Object.keys(ELEMENTS).slice().sort(function(a, b){
+    if (r.score[b] !== r.score[a]) return r.score[b] - r.score[a];
+    return 0;
+  });
+  sorted.forEach(function(e, i){
+    var pct = r.score[e] / 60 * 100;
+    var row = document.createElement("div");
+    row.className = "row" + (e === el ? " top" : "");
+    row.innerHTML =
+      '<div class="en"><i style="background:' + ELEMENTS[e].color + '"></i>' + e + '</div>' +
+      '<div class="bar"><s style="background:' + ELEMENTS[e].color + ';opacity:' + (e === el ? ".95" : ".55") + '"></s></div>' +
+      '<div class="pc">' + pct.toFixed(1) + '%</div>';
+    ratioBox.appendChild(row);
+    setTimeout(function(){
+      row.querySelector(".bar s").style.width = pct.toFixed(1) + "%";
+    }, 40 + i * 55);
+  });
+  document.getElementById("result-ratio-note").textContent =
+    "三十五道题里，你有 " + r.hit[el] + " 次走向" + el + "。满分 60 分，占比 = 该元素得分 / 60。";
+
+  /* 性格倾向 */
+  renderDims(r);
+  document.getElementById("copy-hint").textContent = "";
+}
+
+function renderDims(r){
+  var n = r.picks.length;
+  var book = 0, travel = 0, human = 0, quick = 0, steady = 0, direct = 0;
+  r.picks.forEach(function(p){
+    var sc = p.q.scene, m = p.o.m, s = p.o.s;
+    if (sc === "书页") book++; else if (sc === "行旅") travel++; else human++;
+    if (m === "雷" || m === "火") quick++;
+    if (m === "岩" || m === "冰") steady++;
+    if (s === "雷" || s === "火" || s === "风") direct++;
+  });
+
+  var dims = [
+    { left:"求知", right:"实行", v: Math.round(book / ((book + travel) || 1) * 100),
+      note:"书页 " + book + " · 行旅 " + travel },
+    { left:"联结", right:"独处", v: Math.round(human / n * 100),
+      note:"人间 " + human + " / " + n },
+    { left:"快断", right:"斟酌", v: Math.round(quick / n * 100),
+      note:"主位雷·火 " + quick + " / " + n },
+    { left:"稳固", right:"应变", v: Math.round(steady / n * 100),
+      note:"主位岩·冰 " + steady + " / " + n },
+    { left:"直给", right:"含蓄", v: Math.round(direct / n * 100),
+      note:"副位雷·火·风 " + direct + " / " + n }
+  ];
+
+  var box = document.getElementById("result-dims");
+  box.innerHTML = "";
+  dims.forEach(function(d, i){
+    var leftFirst = d.v >= 50;
+    var fill = leftFirst
+      ? 'left:50%;width:' + (d.v - 50) * 2 + '%;background:var(--gold)'
+      : 'left:' + (d.v) + '%;width:' + (50 - d.v) * 2 + '%;background:#7E878C';
+    var wrap = document.createElement("div");
+    wrap.className = "dim";
+    wrap.innerHTML =
+      '<div class="dim-head"><b>' + d.left + ' ' + d.v + '%</b><span>' + (100 - d.v) + '% ' + d.right + '</span></div>' +
+      '<div class="dim-track"><div class="dim-fill"></div></div>' +
+      '<div class="dim-note">' + d.note + '</div>';
+    box.appendChild(wrap);
+    var f = wrap.querySelector(".dim-fill");
+    f.style.left = "50%";
+    f.style.width = "0";
+    f.style.background = leftFirst ? "var(--gold)" : "#6E787E";
+    setTimeout(function(){
+      f.style.left = (leftFirst ? 50 : d.v) + "%";
+      f.style.width = Math.abs(d.v - 50) * 2 + "%";
+    }, 240 + i * 70);
+  });
+}
+
+/* 复制 */
+document.getElementById("btn-copy").addEventListener("click", function(){
+  var r = state.result;
+  if (!r) return;
+  var el = r.top, info = RESULTS[el + "|" + r.mode];
+  var top2 = Object.keys(ELEMENTS)
+    .filter(function(e){ return e !== el; })
+    .sort(function(a, b){ return r.score[b] - r.score[a]; })[0];
+  var txt =
+    "《神明会在哪一刻看见你》\n" +
+    "我抽到的是：" + el + "系神之眼 · " + info.name + "（在" + r.mode + "里得到）\n" +
+    "「" + info.lead + "」\n" +
+    "三十五道题里，" + r.hit[el] + " 次走向" + el + "；其次是" + top2 + "。\n" +
+    "适合一起组队：" + info.ally.join(" / ") + "\n" +
+    "非官方同人娱乐测试。";
+
+  var done = function(){
+    document.getElementById("copy-hint").textContent = "已复制，可以直接贴到评论区。";
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done).catch(fallback);
+  } else {
+    fallback();
+  }
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = txt;
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); }
+    catch (e) { document.getElementById("copy-hint").textContent = "复制失败，请手动选择文字。"; }
+    document.body.removeChild(ta);
+  }
+});
+
+document.getElementById("btn-again").addEventListener("click", function(){
+  state.idx = 0;
+  state.answers = new Array(QUESTIONS.length).fill(-1);
+  state.result = null;
+  document.getElementById("items-panel").style.display = "none";
+  document.getElementById("btn-show-items").textContent = "查看我的 35 个选择";
+  document.getElementById("copy-hint").textContent = "";
+  go("quiz");
+  renderQuestion();
+});
+
+/* 复盘：查看自己的 35 个选择 */
+document.getElementById("btn-show-items").addEventListener("click", function(){
+  var r = state.result;
+  if (!r) return;
+  var panel = document.getElementById("items-panel");
+  if (panel.style.display === "block"){
+    panel.style.display = "none";
+    this.textContent = "查看我的 35 个选择";
+    return;
+  }
+  var list = document.getElementById("items-list");
+  list.innerHTML = r.picks.map(function(p, i){
+    return '<div class="pick-row"><span class="pick-no">' + String(i + 1).padStart(2, "0") + '</span>' +
+           '<span class="pick-place">' + p.q.place + '</span>' +
+           '<span class="pick-text">' + p.o.t + '</span></div>';
+  }).join("");
+  panel.style.display = "block";
+  this.textContent = "收起我的选择";
+});
+
+/* 键盘：A/B/C/D 与数字键可直接作答 */
+document.addEventListener("keydown", function(ev){
+  if (!views.quiz.classList.contains("is-active")) return;
+  var k = ev.key.toUpperCase();
+  var map = { "A":0, "B":1, "C":2, "D":3, "1":0, "2":1, "3":2, "4":3 };
+  if (map.hasOwnProperty(k)){
+    var btns = elOpts.querySelectorAll(".opt");
+    if (btns[map[k]]){
+      ev.preventDefault();
+      btns[map[k]].click();
+    }
+  }
+});
+</script>
+</body>
+</html>
+</content>
